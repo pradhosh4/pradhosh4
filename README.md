@@ -10,7 +10,7 @@
 <a href="mailto:YOUR_EMAIL@example.com">
   <img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/www.linkedin.com/in/pradhosh">
+<a href="https://www.linkedin.com/in/pradhosh">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0891B2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
