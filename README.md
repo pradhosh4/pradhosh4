@@ -98,26 +98,6 @@ A prediction application designed around agricultural risk and claim probability
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
-## 📈 GitHub Snapshot
-
-<div align="center">
-
-<a href="https://github.com/pradhosh4">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pradhosh4&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&theme=transparent&title_color=A855F7&icon_color=22D3EE&text_color=C7D2FE"/>
-</a>
-<a href="https://github.com/pradhosh4">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pradhosh4&layout=compact&hide_border=true&langs_count=8&theme=transparent&title_color=22D3EE&text_color=C7D2FE"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/pradhosh4">
-<img src="https://streak-stats.demolab.com?user=pradhosh4&theme=transparent&hide_border=true&ring=A855F7&fire=F59E0B&currStreakLabel=22D3EE&sideLabels=C7D2FE&dates=94A3B8" />
-</a>
-
-</div>
-
-<img src="./assets/divider.svg" alt="" width="100%"/>
 
 ## 🧩 What I'm Building
 
