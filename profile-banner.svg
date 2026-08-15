@@ -1,0 +1,37 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#090A1A"/>
+    <stop offset="0.45" stop-color="#11132B"/>
+    <stop offset="1" stop-color="#071A25"/>
+  </linearGradient>
+  <linearGradient id="grad" x1="90" y1="60" x2="1060" y2="250" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#A855F7"/>
+    <stop offset="0.35" stop-color="#22D3EE"/>
+    <stop offset="0.7" stop-color="#34D399"/>
+    <stop offset="1" stop-color="#F59E0B"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" stroke="#FFFFFF" stroke-opacity=".055"/>
+  </pattern>
+</defs>
+<rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="28" fill="url(#grid)"/>
+<circle cx="1020" cy="45" r="120" fill="#A855F7" fill-opacity=".12" filter="url(#glow)"/>
+<circle cx="1110" cy="260" r="145" fill="#22D3EE" fill-opacity=".09" filter="url(#glow)"/>
+<path d="M-20 250C180 170 260 320 450 225C650 125 740 255 910 175C1050 110 1120 130 1230 70" stroke="url(#grad)" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+<path d="M-20 270C180 190 260 340 450 245C650 145 740 275 910 195C1050 130 1120 150 1230 90" stroke="url(#grad)" stroke-width="1" opacity=".28"/>
+<g filter="url(#glow)">
+  <circle cx="925" cy="86" r="4" fill="#A855F7"/>
+  <circle cx="1010" cy="155" r="4" fill="#22D3EE"/>
+  <circle cx="1090" cy="225" r="4" fill="#34D399"/>
+  <circle cx="850" cy="230" r="3" fill="#F59E0B"/>
+</g>
+<text x="72" y="105" fill="#A5B4FC" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4">AI &amp; DATA SCIENCE • BUILDER • EXPLORER</text>
+<text x="70" y="168" fill="white" font-family="Inter,Arial,sans-serif" font-size="52" font-weight="800">PRADHOSH</text>
+<text x="72" y="204" fill="#CBD5E1" font-family="Inter,Arial,sans-serif" font-size="20">Turning data, ML &amp; software into useful products.</text>
+<rect x="72" y="232" width="300" height="40" rx="20" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".14"/>
+<text x="94" y="258" fill="#E2E8F0" font-family="Inter,Arial,sans-serif" font-size="15">Python  •  ML  •  Flask  •  SQL</text>
+<text x="1060" y="292" fill="#94A3B8" font-family="Inter,Arial,sans-serif" font-size="12" text-anchor="middle">github.com/pradhosh4</text>
+</svg>
