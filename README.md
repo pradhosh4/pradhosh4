@@ -7,7 +7,7 @@
 <a href="https://github.com/pradhosh4">
   <img src="https://img.shields.io/badge/GitHub-pradhosh4-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="mailto:YOUR_EMAIL@example.com">
+<a href="mailto:gspradhosh@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/pradhosh">
